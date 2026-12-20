@@ -1,8 +1,8 @@
 # 🖐️ PalmSense — Palm Biometric Authentication & AI Palmistry
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://palmsense-app.streamlit.app/)
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)]
 
-🔗 **Live Demo:** (https://palmsense-app.streamlit.app/](https://palmsense-bkeub42rybk2rsdvluw9dt.streamlit.app/))
+🔗 **Live Demo:** (https://palmsense-bkeub42rybk2rsdvluw9dt.streamlit.app/))
 
 **PalmSense** is a full-stack Python & Streamlit web application built as a **Digital Image Processing (DIP)** project. It combines a computer-vision palm biometric authentication pipeline with a Retrieval-Augmented Generation (RAG) and Google Gemini-powered AI palmistry reader, multi-language report generator, and context-aware chatbot.
 
